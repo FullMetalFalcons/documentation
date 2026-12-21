@@ -2,7 +2,11 @@
 
 Welcome to the Xavier-FTC Documentation repository! This repository hopes to provide all the necessary information and resources for team members, mentors, and contributors, interested in programming.
 
-## 2024 Oboarding
+## 2026 Programming (Pedro Pathing)
+
+- [Pedro Pathing guide](2026/pedro-pathing/README.md) - setting up, tuning and writing autonomous with the team quickstart.
+
+## 2024 Onboarding
 
 - [2024 Onboarding](2024/onboarding/README.md)
 
@@ -27,7 +31,11 @@ Here are some useful links for getting started and staying informed:
 - [FTC Android Studio Programming Tutorial](https://ftc-docs.firstinspires.org/en/latest/programming_resources/android_studio_java/Android-Studio-Tutorial.html)
 - [FTC SDK](https://github.com/FIRST-Tech-Challenge/FtcRobotController) - Official base software for all FTC teams.
 
-- **Roadrunner** - Popular software built on top of the FTC SDK for advanced robot positioning and control.
+- **Pedro Pathing** - the path-following library the teams now use (replaces Roadrunner).
+  - [Pedro Pathing documentation](https://pedropathing.com/docs/pathing)
+  - [Pedro Pathing Quickstart](https://github.com/Pedro-Pathing/Quickstart)
+
+- **Roadrunner (legacy)** - Popular software built on top of the FTC SDK for advanced robot positioning and control.
   - [RoadRunner Quickstart Repo](https://github.com/acmerobotics/road-runner-quickstart)
   - [RoadRunner Documentation](https://rr.brott.dev/docs/v1-0/tuning/) - Unofficial documentation with detailed descriptions and tuning guides.
 

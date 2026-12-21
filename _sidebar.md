@@ -1,3 +1,4 @@
 - [Home](/README.md)
+  - [Pedro Pathing](/2026/pedro-pathing/README.md)
   - [Legacy Docs](/legacy/2019/README.md)
     - [Robot Basics](/legacy/2019/robot-basics.md)
